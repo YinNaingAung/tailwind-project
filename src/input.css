@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+  @theme{
+    --color-primary :#0096ff;
+    --font-Arimo: 'Arimo', sans-serif;
+  }
+   .btn {
+        @apply bg-blue-600 rounded-full text-white  px-5 py-2;
+     }
